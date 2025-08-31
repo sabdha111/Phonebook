@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Phonebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>📒 Phonebook</h2>
+
+  <div>
+    <input id="name" type="text" placeholder="Name">
+    <input id="phone" type="text" placeholder="Phone">
+    <button onclick="addContact()">Add</button>
+    <button onclick="updateContact()">Update</button>
+    <span class="error" id="error"></span>
+  </div>
+
+  <div>
+    <input id="search" type="text" placeholder="Search..." onkeyup="renderContacts()">
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Name</th><th>Phone</th><th>Action</th></tr>
+    </thead>
+    <tbody id="contactList"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
